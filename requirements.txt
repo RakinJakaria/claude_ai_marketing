@@ -1,0 +1,28 @@
+# Claude AI Marketing Suite — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── PDF Report Generation (for pdf_report.py) ────────────────────────────────
+reportlab>=4.0.0          # PDF generation with advanced layouts
+
+# ── Optional: Enhanced HTML to PDF ───────────────────────────────────────────
+# weasyprint>=60.0        # HTML/CSS to PDF (alternative to reportlab)
+# pdfkit>=1.0.0           # wkhtmltopdf wrapper
+
+# ── Optional: Enhanced Web Scraping (for analyze.py / fetch_page.py) ─────────
+# requests>=2.31.0        # Better HTTP client (fallback: urllib built-in)
+# beautifulsoup4>=4.12.0  # Better HTML parsing (fallback: html.parser built-in)
+# lxml>=4.9.0             # Faster XML/HTML parser
+
+# ── Optional: Data Analysis ───────────────────────────────────────────────────
+# pandas>=2.0.0           # Data manipulation for ROI calculations
+# tabulate>=0.9.0         # Pretty table formatting in terminal
+
+# ── Optional: AI / API Integration ───────────────────────────────────────────
+# anthropic>=0.25.0       # Anthropic Python SDK (for direct API calls)
+# openai>=1.0.0           # OpenAI API (optional integration)
+
+# ── No dependencies required for core functionality ──────────────────────────
+# analyze.py     → stdlib only (urllib, html.parser, re, json)
+# fetch_page.py  → stdlib only
+# roi_calculator.py → stdlib only
+# pdf_report.py  → reportlab (optional; falls back to HTML)
